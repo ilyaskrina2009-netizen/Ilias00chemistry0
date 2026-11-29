@@ -1,0 +1,1 @@
+export type LiveProtocol={title:string;reagent:string;status:'preliminary'|'validated';inputs:string[];result:string;steps:string[];warnings:string[];updatedAt:string;type:string;formula?:string;data?:Record<string,unknown>}
